@@ -1,0 +1,5 @@
+name=荣耀钱包 GPay
+summary=在荣耀钱包刷卡页注入 Google Pay 快捷按钮：点击即把 NFC 默认支付切到 Google 并拉起 Google Wallet（锁屏可用，需 root + LSPosed）。
+description=在荣耀钱包刷卡页注入 Google Pay 药丸按钮：点击后把默认 NFC 支付组件切换为 Google Wallet 的 HCE 服务并拉起 Google Wallet 快捷刷卡页；支持锁屏下跳过密码直接刷卡（需 root + LSPosed）。不接触任何支付凭据、交易数据或卡信息。
+version=1.3.0
+versionCode=17
